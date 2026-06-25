@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "195418480610",
+    "firebase_url": "https://estacionaai-database-default-rtdb.firebaseio.com",
+    "project_id": "estacionaai-database",
+    "storage_bucket": "estacionaai-database.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:195418480610:android:2c3001a2407dbda0d4e3bb",
+        "android_client_info": {
+          "package_name": "com.estacionaai.business"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDz4k9yPbx6clMDY3eNcmvULppvd7uJMOs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:195418480610:android:80768084e6ed243fd4e3bb",
+        "android_client_info": {
+          "package_name": "com.estacionaai.client"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDz4k9yPbx6clMDY3eNcmvULppvd7uJMOs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew assembleBusinessDebug --stacktrace)",
+      "Bash(./android/gradlew.bat assembleBusinessDebug)",
+      "Bash(./gradlew assembleBusinessDebug)",
+      "Bash(echo:*)",
+      "Bash(java:*)"
+    ]
+  }
+}
